@@ -42,5 +42,6 @@ def print_matrix_status() -> None:
     else:
         inside_matrix()
 
+
 if __name__ == "__main__":
     print_matrix_status()
