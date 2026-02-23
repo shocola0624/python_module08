@@ -69,7 +69,7 @@ def main() -> None:
     x = np.arange(len(av))
     y = [len(i) for i in av]
 
-    fig, ax = plt.subplots()
+    _, ax = plt.subplots()
 
     ax.bar(x, y, width=1, edgecolor="white", linewidth=0.7)
 
