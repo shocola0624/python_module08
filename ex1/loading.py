@@ -73,9 +73,11 @@ def main() -> None:
 
     ax.bar(x, y, width=1, edgecolor="white", linewidth=0.7)
 
+    plt.savefig("matrix_analysis.png")
     plt.show()
 
     print("Analysis complete!")
+    print("Results saved to: matrix_analysis.png")
 
 
 if __name__ == "__main__":
