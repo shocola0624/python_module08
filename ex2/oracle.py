@@ -15,8 +15,10 @@ def main() -> None:
 
         # matrix mode
         mode = envs["MATRIX_MODE"]
-        if mode:
-            print("Mode:", mode)
+        if mode == "development":
+            print("Mode: development")
+        elif mode == "production":
+            print("Mode: production")
         else:
             print("Mode: Not found")
 
