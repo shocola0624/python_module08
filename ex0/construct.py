@@ -37,6 +37,7 @@ def print_matrix_status() -> None:
         print("Package installation path:")
         print(site.getsitepackages()[0])
 
+    # Compare the current environment with the base environment
     cur_path = sys.prefix
     base_path = sys.base_prefix
     if cur_path == base_path:
