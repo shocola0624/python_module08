@@ -1,6 +1,15 @@
 #!/usr/bin/env python3
 
 def main() -> None:
+    print("=== pip vs poetry ===")
+    print("Installing with pip")
+    print("- pip install -r requirements.txt")
+    print("- python3 loading.py")
+    print("Installing with poetry")
+    print("- poetry install")
+    print("- poetry run python loading.py")
+    print()
+
     print("LOADING STATUS: Loading programs...")
     print()
 
@@ -44,7 +53,7 @@ def main() -> None:
         print()
         print("Run whichever you prefer:")
         print("pip install -r requirements.txt")
-        print("poetry run python loading.py")
+        print("poetry install")
         return
 
     print("Analyzing Matrix data...")
